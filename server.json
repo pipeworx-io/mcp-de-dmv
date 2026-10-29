@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.pipeworx-io/de-dmv",
   "title": "De Dmv",
-  "description": "Delaware DMV MCP — registered vehicles by fuel type, EV adoption, the state's electric",
-  "version": "0.1.1",
+  "description": "Delaware DMV MCP — registered vehicles by fuel type, EV adoption, the state's electric vehicle and…",
+  "version": "0.2.0",
   "websiteUrl": "https://pipeworx.io/packs/de-dmv",
   "repository": {
     "url": "https://github.com/pipeworx-io/mcp-de-dmv",
